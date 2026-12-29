@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://20xkhsd6stb7"]
+
+[ext_resource type="Script" uid="uid://bjobca16mngrh" path="res://scripts/MainPark.gd" id="1_main"]
+[ext_resource type="Script" uid="uid://bsw0yj86tdgfc" path="res://scripts/TerrainOcean.gd" id="2_terrain"]
+[ext_resource type="Script" uid="uid://bg82vp2ph6bd1" path="res://scripts/LightingRig.gd" id="3_lighting"]
+[ext_resource type="Script" uid="uid://bbm4ed7lm3qei" path="res://scripts/CoasterSystem.gd" id="4_coaster"]
+[ext_resource type="Script" uid="uid://5h68ipwcuwkr" path="res://scripts/ParkBuilder.gd" id="5_builder"]
+[ext_resource type="Script" uid="uid://b3u8gpi7bc2g6" path="res://scripts/GuestManager.gd" id="6_guests"]
+[ext_resource type="Script" uid="uid://cpxf08rdhvx08" path="res://scripts/EconomyManager.gd" id="7_econ"]
+[ext_resource type="Script" uid="uid://djdevgk6euhu7" path="res://scripts/CameraController.gd" id="8_cam"]
+[ext_resource type="Script" uid="uid://c1gex67d2rsl5" path="res://scripts/AudioSynth.gd" id="9_audio"]
+[ext_resource type="PackedScene" path="res://scenes/HUD.tscn" id="10_hud"]
+
+[node name="MainPark" type="Node3D" unique_id=2047124898 groups=["pf_scene"]]
+script = ExtResource("1_main")
+
+[node name="TerrainOcean" type="Node3D" parent="." unique_id=2097725353]
+script = ExtResource("2_terrain")
+
+[node name="LightingRig" type="Node3D" parent="." unique_id=1980742873]
+script = ExtResource("3_lighting")
+
+[node name="CoasterSystem" type="Node3D" parent="." unique_id=1172096303]
+script = ExtResource("4_coaster")
+
+[node name="ParkBuilder" type="Node3D" parent="." unique_id=1908535256]
+script = ExtResource("5_builder")
+
+[node name="GuestManager" type="Node3D" parent="." unique_id=934634532]
+script = ExtResource("6_guests")
+
+[node name="EconomyManager" type="Node" parent="." unique_id=359095781]
+script = ExtResource("7_econ")
+
+[node name="CameraController" type="Node3D" parent="." unique_id=1225778097]
+script = ExtResource("8_cam")
+
+[node name="AudioSynth" type="Node" parent="." unique_id=1043465152]
+script = ExtResource("9_audio")
+
+[node name="HUD" parent="." unique_id=776346045 instance=ExtResource("10_hud")]

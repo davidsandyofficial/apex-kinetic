@@ -1,0 +1,6 @@
+﻿# Godot 4 cache & build artifacts
+.godot/
+*.tmp
+*.log
+build/
+export/
